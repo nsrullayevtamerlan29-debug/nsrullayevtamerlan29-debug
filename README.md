@@ -1,6 +1,6 @@
 <h1 align="center">Tamerlan Nəsrullayev</h1>
 <p align="center"><b>Digital Marketer · Low-Code Developer · AI Automation</b><br>
-Founder of VOT Agency & Vintiy.com · Bakı, Azərbaycan 🇦🇿</p>
+Founder of VOT Agency · Building Lumera (AI, stealth) · Şəki & Bakı, Azərbaycan 🇦🇿</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tamerlan-nesrullayev-7a6707351"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -96,6 +96,18 @@ AI ilə hazırladığım karikatura, animasiya və reels videoları: **16 video*
 </p>
 
 <p align="center"><a href="https://nsrullayevtamerlan29-debug.github.io/ai-animasiya/"><img src="https://img.shields.io/badge/▶_Bütün_videoları_izlə-D97757?style=for-the-badge" alt="Bütün videoları izlə"></a></p>
+
+---
+
+### 🏆 Hakatonlar və proqramlar
+| Tədbir | Rolum | Nə etdim |
+|---|---|---|
+| **Sənaye 4.0 Hakatonu** · 4SİM, Bakı · 2 dekabr 2026 | İştirakçı (fərdi) | [**TƏHVİL**](https://github.com/nsrullayevtamerlan29-debug/hacaton-senaye): zavod üçün ağıllı növbə təhvili. Operator 30 saniyə danışır, AI unudulanı soruşur, açıq LOTO və iş icazələrini önə çıxarır, imzalı PDF təhvil sənədi hazırlayır |
+| **Openwave** · Açıq İnnovasiya Proqramı, Bakı | Komanda kapitanı | Komandaya rəhbərlik etdim |
+
+### 🎓 Təhsil
+- **Div Academy**: IT Business Analysis (2026): SDLC, Agile/Scrum, elicitation, BPMN, UML, Jira, SQL
+- **Şəki Dövlət Texniki Kolleci**: Nəqliyyat vasitələrinin texniki istismarı (2022–2025)
 
 ---
 
