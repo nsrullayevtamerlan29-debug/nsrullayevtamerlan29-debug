@@ -12,7 +12,7 @@ Founder of VOT Agency · Building Lumera (AI, stealth) · Şəki & Bakı, Azərb
 ---
 
 ### 👋 Haqqımda
-Bizneslər üçün marketinqi və gündəlik işi avtomatlaşdırıram. Satış mətnindən video montajına, CRM seçimindən veb sayta qədər hər mərhələdə AI ilə işləyən sistemlər qururam.
+**VOT Agency** komandamla biznes sahiblərinin işini asanlaşdıran rəqəmsal sistemlər hazırlayırıq: CRM, ERP, idarəetmə panelləri və avtomatlaşdırma. Məqsədimiz bizneslərin daha tez böyüməsidir. Bizneslər üçün marketinqi və gündəlik işi avtomatlaşdırıram. Satış mətnindən video montajına, CRM seçimindən veb sayta qədər hər mərhələdə AI ilə işləyən sistemlər qururam.
 
 - 🤖 AI avtomatlaşdırma: Claude Code skill-ləri, n8n və Make workflow-ları
 - 🎬 Kontent: Reels / TikTok satış ssenariləri, qısa film ssenariləri, avtomatik montaj
@@ -106,6 +106,7 @@ AI ilə hazırladığım karikatura, animasiya və reels videoları: **16 video*
 | **Openwave** · Açıq İnnovasiya Proqramı, Bakı | Komanda kapitanı | Komandaya rəhbərlik etdim |
 
 ### 🎓 Təhsil
+- **ELLIN MMC**: Proqramlaşdırma, Fullstack (Frontend və Backend) (2026, davam edir): HTML/CSS, JavaScript, React, C#/.NET, REST API, SQL
 - **Div Academy**: IT Business Analysis (2026): SDLC, Agile/Scrum, elicitation, BPMN, UML, Jira, SQL
 - **Şəki Dövlət Texniki Kolleci**: Nəqliyyat vasitələrinin texniki istismarı (2022–2025)
 
@@ -129,9 +130,9 @@ AI ilə hazırladığım karikatura, animasiya və reels videoları: **16 video*
 | **AI video montaj sistemi** | Çəkilişdən hazır Reels-ə qədər: subtitr, musiqi, SFX, stil kitabxanası | Claude Code, Python, Node.js |
 | **Şəxsi portfolio saytı** | AI avtomatlaşdırma və rəqəmsal marketinq xidmətləri | HTML, CSS |
 | **Rossmann header & banner** | Frontend tapşırığı: header və banner | HTML, CSS |
-| **CRM sistemləri analizi** | CRM həllərinin müqayisə matrisi və vizualları | Excel, AI vizual |
-| **ERP sistemləri analizi** | ERP həllərinin müqayisə matrisi və vizualları | Excel, AI vizual |
-| **Dashboard tipləri analizi** | Dashboard növlərinin analiz matrisi | Excel, data viz |
+| **[CRM sistemləri analizi](https://github.com/nsrullayevtamerlan29-debug/crm-sistemleri-analiz)** | 13 CRM tipinin müqayisə matrisi, 16 konsept panel, interaktiv pipeline demosu | Excel, AI vizual, prototip |
+| **[ERP sistemləri analizi](https://github.com/nsrullayevtamerlan29-debug/erp-sistemleri-analiz)** | 13 ERP tipinin müqayisə matrisi və 16 konsept panel | Excel, AI vizual |
+| **[Dashboard tipləri analizi](https://github.com/nsrullayevtamerlan29-debug/dashboard-tipleri-analiz)** | 16 dashboard tipi, 18 konsept panel, VoT GRAft ERP təqdimatı | Excel, data viz |
 | **Codementor.x dizaynları** | IT tədris layihəsi üçün poster və infoqrafikalar | Dizayn |
 
 ---
